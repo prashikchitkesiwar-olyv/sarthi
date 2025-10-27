@@ -1,0 +1,5 @@
+{
+  "name": "CIBIL Report AI Assistant",
+  "description": "An intelligent chatbot that allows users to upload their CIBIL report and ask specific questions. The AI, powered by Gemini, provides answers based solely on the content of the uploaded document.",
+  "requestFramePermissions": []
+}
